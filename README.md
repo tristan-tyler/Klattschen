@@ -18,16 +18,31 @@ brew install espeak-ng
 
 ## Setup
 
+```bash
+git clone https://github.com/tristan-tyler/Klattschen.git
+cd Klattschen
+uv sync
+```
+
 ## Examples
 
 ```bash
 uv run main.py "we've got a problem over here"
 ```
+
 > wiːv ɡɑːt ɐ pɹɑːbləm oʊvɚ hɪɹ
-> W IY V  G AO T  AH  P R AO B L EH M  OW V ER  HH IY R
+
+```text
+W IY V  G AO T  AH  P R AO B L EH M  OW V ER  HH IY R
+```
 
 ```bash
 uv run main.py "Peter Piper picked a peck of pickled pepper. A peck of pickled peppers Peter Piper picked. If Peter Piper picked a peck of pickled peppers, Where's the peck of pickled peppers Peter Piper picked?"
 ```
+
 > piːɾɚ paɪpɚ pɪkt ɐ pɛk ʌv pɪkəld pɛpɚɹ ɐ pɛk ʌv pɪkəld pɛpɚz piːɾɚ paɪpɚ pɪkt ɪf piːɾɚ paɪpɚ pɪkt ɐ pɛk ʌv pɪkəld pɛpɚz wɛɹz ðə pɛk ʌv pɪkəld pɛpɚz piːɾɚ paɪpɚ pɪkt
-> P IY T ER  P AE IY P ER  P IY K T  AH  P EH K  AO V  P IY K EH L D  P EH P ER R  AH  P EH K  AO V  P IY K EH L D  P EH P ER Z  P IY T ER  P AE IY P ER  P IY K T  IY F  P IY T ER  P AE IY P ER  P IY K T  AH  P EH K  AO V  P IY K EH L D  P EH P ER Z  W EH R Z  DH EH  P EH K  AO V  P IY K EH L D  P EH P ER Z  P IY T ER  P AE IY P ER  P IY K T
+
+```text
+P IY T ER  P AE IY P ER  P IY K T  AH  P EH K  AO V  P IY K EH L D  P EH P ER R  AH  P EH K  AO V  P IY K EH L D  P EH P ER Z  P IY T ER  P AE IY P ER  P IY K T  IY F  P IY T ER  P AE IY P ER  P IY K T  AH  P EH K  AO V  P IY K EH L D  P EH P ER Z  W EH R Z  DH EH  P EH K  AO V  P IY K EH L D  P EH P ER Z  P IY T ER  P AE IY P ER  P IY K T
+```
+
